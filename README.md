@@ -3,7 +3,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ahmartariq" alt="ahmartariq" /></a> </p>
 
-- 🔭 I’m currently working as **A Frontend Developer on React**
+- 🔭 I’m currently working as **A MERN Stack Developer**
 
 - 🌱 I’m currently learning **SYSTEM ARCHITECTURE**
 
