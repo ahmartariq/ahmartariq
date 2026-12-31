@@ -1,0 +1,32 @@
+{
+  "github_username": "ahmartariq",
+  "handle": "ahmar",
+  "host": "tixer",
+  "city": "Islamabad",
+  "latitude": 33.6844,
+  "longitude": 73.0479,
+  "timezone": "Asia/Karachi",
+  "utc_offset_hours": 5,
+  "commits_to_show": 5,
+  "tagline": "Tixer Tech · Islamabad · building since 2022",
+  "avatar": {
+    "skin": "#cf9a74",
+    "skin_shade": "#b27d5a",
+    "hair": "#1c1714",
+    "jacket": "#1f1e22",
+    "jacket_light": "#36343c",
+    "tee": "#f4f1ea",
+    "pants": "#a9c0d8",
+    "pants_shade": "#7f97b4",
+    "glasses_color": "#d6a38c",
+    "curtain": "#c9b48f",
+    "curtain_shade": "#a8936f",
+    "beard_color": "#211b18"
+  },
+  "scenes": [
+    "desk"
+  ],
+  "private_orgs": [
+    "tixertech"
+  ]
+}
