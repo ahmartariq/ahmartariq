@@ -10,6 +10,8 @@ I'm a software engineer and solution architect, and the founder of Tixer Tech, a
 - 🌱 Almost done learning system architecture and scaling on AWS. Next up: AI agent architecture and running LLMs in production.
 - 🐺 Fun fact: I used to be obsessed with huskies, and I still like them.
 
+### What I use
+
 <p align="center">
-  <img src="./out/stack.svg" alt="Tech stack" width="100%">
+  <img src="./out/stack.svg" alt="Tools I use: React, Next.js, TypeScript, Tailwind, Flutter, Node.js, NestJS, Express, Laravel, FastAPI, Django, PostgreSQL, MongoDB, MySQL, Redis, AWS, Azure, Supabase, Firebase, Claude, OpenAI, Stripe, PayPal, Wise, Figma" width="100%">
 </p>
